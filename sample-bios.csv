@@ -1,0 +1,7 @@
+workstation,manufacturer,model,bios_version,bios_date
+WS-01,Dell,OptiPlex 7090,1.14.0,2023-05-10
+WS-02,Dell,OptiPlex 7090,1.22.1,2025-02-15
+WS-03,HP,ProDesk 400,2.15.0,2022-11-20
+WS-04,HP,ProDesk 400,2.20.3,2024-08-01
+WS-05,Lenovo,ThinkCentre M70,1.05,2021-06-30
+WS-06,Dell,OptiPlex 7090,not-a-version,2024-01-01
